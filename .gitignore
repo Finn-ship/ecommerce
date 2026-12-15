@@ -1,0 +1,27 @@
+# Dépendances Composer (à réinstaller avec `composer install`)
+/vendor/
+
+# Configuration locale et secrets
+/.env
+/.env.*
+!/.env.example
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+
+# Journaux, caches et fichiers temporaires
+/logs/
+/cache/
+/tmp/
+*.log
+
+# Base SQLite locale et fichiers temporaires associés
+/data/*.db
+/data/*.db-*
+
+# Fichiers téléversés par l'application
+/public/uploads/*
+!/public/uploads/.gitkeep
