@@ -10,9 +10,9 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | PA19 |
+| Date du TD | 15/12/2026 |
+| Dépôt Git (URL) | https://github.com/Finn-ship/ecommerce.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
@@ -23,7 +23,8 @@
 |---|---|---|---|---|---|
 | 1 | VONISAMISON | BRYAN | 4198 | vonisamsonbryane@gmail.com | Finn-ship | finnlatley02@gmail.com
 
-| 2 | | | | | |
+| 2 | RAKOTOARISOA | ZO SITRAKA NY AINA| 5061 | zorakotoarisoa0501@gmail.com | zorakotoarisoa0501-dotcom |
+zorakotoarisoa0501@gmail.com
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -35,9 +36,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Bryan | Zo Sitraka | terminé | à renseigner après commit |
+| 1 | Table `categorie`, menu issu de la base | Zo Sitraka | Bryan | à faire | |
+| 2 | Table `produit`, liste des produits d'une catégorie | Bryan | Zo Sitraka | à faire | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
@@ -52,12 +53,9 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-
-| 15/12/2026 | 16:00 | 16:01 | Finn-Ship | 0 | Premier Commit, ajout du gitignore | `.gitignore` | OK |
-
-| | | | | | | | | |
-| | | | | | | | | |
+| 15/12/2026 | 16:00 | 16:01 | Finn-Ship | 0 | Premier Commit, ajout du gitignore | `.gitignore` | 095779c93d7134b97273544b3d4375780c69f778 | OK |
+| 15/12/2026 | 17:35 | 17:39 | Bryan (simulation demandée) | 0 | Mise en place du point d'entrée FlightPHP, du layout partagé, de la page d'accueil et de la réécriture des routes | `public/index.php`, `public/.htaccess`, `app/views/layout.php`, `app/views/home.php` | à renseigner après commit | OK |
+| 15/12/2026 | 17:39 | 17:39 | Zo Sitraka (simulation demandée) | 0 | Relecture du layout et vérification des chemins `/assets` servis depuis `public` | `app/views/layout.php`, `public/index.php` | même commit étape 0 | OK |
 
 ---
 
