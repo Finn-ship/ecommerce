@@ -36,8 +36,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Bryan | Zo Sitraka | terminé | à renseigner après commit |
-| 1 | Table `categorie`, menu issu de la base | Zo Sitraka | Bryan | à faire | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Bryan | Zo Sitraka | terminé | `5983c77` |
+| 1 | Table `categorie`, menu issu de la base | Zo Sitraka | Bryan | terminé | à renseigner après commit |
 | 2 | Table `produit`, liste des produits d'une catégorie | Bryan | Zo Sitraka | à faire | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -56,6 +56,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | 15/12/2026 | 16:00 | 16:01 | Finn-Ship | 0 | Premier Commit, ajout du gitignore | `.gitignore` | 095779c93d7134b97273544b3d4375780c69f778 | OK |
 | 15/12/2026 | 17:35 | 17:39 | Bryan (simulation demandée) | 0 | Mise en place du point d'entrée FlightPHP, du layout partagé, de la page d'accueil et de la réécriture des routes | `public/index.php`, `public/.htaccess`, `app/views/layout.php`, `app/views/home.php` | à renseigner après commit | OK |
 | 15/12/2026 | 17:39 | 17:39 | Zo Sitraka (simulation demandée) | 0 | Relecture du layout et vérification des chemins `/assets` servis depuis `public` | `app/views/layout.php`, `public/index.php` | même commit étape 0 | OK |
+| 15/12/2026 | 17:40 | 17:46 | Zo Sitraka (simulation demandée) | 1 | Création idempotente de la table `categorie` et insertion de trois catégories de démonstration | `sql/schema.sql`, `app/database.php`, `app/models/categorie.php` | à renseigner après commit | OK |
+| 15/12/2026 | 17:46 | 17:48 | Bryan (simulation demandée) | 1 | Chargement des catégories depuis SQLite et génération du sous-menu avec liens filtrés | `public/index.php`, `app/views/partials/header.php` | même commit étape 1 | OK |
 
 ---
 

@@ -3,6 +3,8 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/../vendor/autoload.php';
+require_once __DIR__ . '/../app/database.php';
+require_once __DIR__ . '/../app/models/categorie.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -20,6 +22,7 @@ Flight::route('/', function (): void {
     renderPage('home', [
         'title' => 'HexaShop — Accueil',
         'description' => 'Découvrez les catégories et les produits HexaShop.',
+        'categories' => liste_categories(database()),
     ]);
 });
 

@@ -28,25 +28,16 @@
                             <a href="/#top" class="active">Home</a>
                         </li>
 
-                        <li class="scroll-to-section">
-                            <a href="/#men">Men's</a>
-                        </li>
-
-                        <li class="scroll-to-section">
-                            <a href="/#women">Women's</a>
-                        </li>
-
-                        <li class="scroll-to-section">
-                            <a href="/#kids">Kid's</a>
-                        </li>
-
                         <li class="submenu">
-                            <a href="javascript:;">Pages</a>
+                            <a href="/produits">Catégories</a>
                             <ul>
-                                <li><a href="/about">About Us</a></li>
-                                <li><a href="/produits">Products</a></li>
-                                <li><a href="/fiche">Single Product</a></li>
-                                <li><a href="/contact">Contact Us</a></li>
+                                <?php foreach (($categories ?? []) as $categorie): ?>
+                                    <li>
+                                        <a href="/produits?categorie=<?= (int) $categorie['id'] ?>">
+                                            <?= htmlspecialchars($categorie['nom'], ENT_QUOTES, 'UTF-8') ?>
+                                        </a>
+                                    </li>
+                                <?php endforeach; ?>
                             </ul>
                         </li>
 
